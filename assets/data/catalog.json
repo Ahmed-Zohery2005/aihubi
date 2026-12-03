@@ -1,0 +1,855 @@
+{
+ "schemaVersion": 1,
+ "updatedOn": "2026-11-27",
+ "leaderboards": [
+  {
+   "task": "textToVideo",
+   "source": "Artificial Analysis Video Arena (T2V v2.1, with audio)",
+   "sourceUrl": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+   "metric": "elo",
+   "priceUnit": "USD per minute of video",
+   "verifiedOn": "2026-11-27",
+   "entries": [
+    {
+     "name": "Wan 3.0",
+     "creator": "Alibaba",
+     "score": 1175,
+     "released": "2026-08",
+     "price": 12.0,
+     "openWeights": false,
+     "api": true
+    },
+    {
+     "name": "Utopai X",
+     "creator": "Utopai Studios",
+     "score": 1173,
+     "released": "2026-09",
+     "openWeights": false,
+     "api": false,
+     "note": "No public API"
+    },
+    {
+     "name": "MiniMax H3 (768p)",
+     "creator": "MiniMax",
+     "score": 1164,
+     "released": "2026-07",
+     "price": 4.8,
+     "openWeights": true,
+     "api": true
+    },
+    {
+     "name": "Hyperflow H3",
+     "creator": "Video Rebirth",
+     "score": 1156,
+     "released": "2026-09",
+     "openWeights": true,
+     "api": false,
+     "note": "API coming soon"
+    },
+    {
+     "name": "Dreamina Seedance 2.5",
+     "creator": "ByteDance Seed",
+     "score": 1154,
+     "released": "2026-07",
+     "price": 34.12,
+     "openWeights": false,
+     "api": true
+    },
+    {
+     "name": "Gemini Omni Flash 1.2",
+     "creator": "Google",
+     "score": 1152,
+     "released": "2026-11",
+     "price": 6.26,
+     "openWeights": false,
+     "api": true
+    },
+    {
+     "name": "MAGI-2",
+     "creator": "Sand.ai",
+     "score": 1150,
+     "released": "2026-11",
+     "price": 4.8,
+     "openWeights": false,
+     "api": true
+    },
+    {
+     "name": "FLUX 3 Max",
+     "creator": "Black Forest Labs",
+     "score": 1150,
+     "released": "2026-10",
+     "price": 8.7,
+     "openWeights": false,
+     "api": true,
+     "note": "Served via Fal"
+    },
+    {
+     "name": "HeyGen Video 1",
+     "creator": "HeyGen",
+     "score": 1150,
+     "released": "2026-10",
+     "price": 2.4,
+     "openWeights": false,
+     "api": true
+    },
+    {
+     "name": "MiniMax H3 Max",
+     "creator": "MiniMax",
+     "score": 1145,
+     "released": "2026-08",
+     "price": 9.6,
+     "openWeights": false,
+     "api": true,
+     "note": "Served via Fal"
+    },
+    {
+     "name": "Kling 4.0",
+     "creator": "KlingAI",
+     "score": 1144,
+     "released": "2026-10",
+     "price": 12.6,
+     "openWeights": false,
+     "api": true
+    },
+    {
+     "name": "FLUX 3",
+     "creator": "Black Forest Labs",
+     "score": 1138,
+     "released": "2026-07",
+     "price": 14.4,
+     "openWeights": false,
+     "api": true
+    },
+    {
+     "name": "SkyReels V4",
+     "creator": "Skywork AI",
+     "score": 1136,
+     "released": "2026-03",
+     "price": 21.0,
+     "openWeights": false,
+     "api": true
+    },
+    {
+     "name": "Dreamina Seedance 2.0",
+     "creator": "ByteDance Seed",
+     "score": 1135,
+     "released": "2026-03",
+     "price": 22.45,
+     "openWeights": false,
+     "api": true
+    },
+    {
+     "name": "P-Video-2-Pro",
+     "creator": "Pruna AI",
+     "score": 1129,
+     "released": "2026-09",
+     "price": 5.7,
+     "openWeights": false,
+     "api": true
+    },
+    {
+     "name": "Gemini Omni Flash 1.1",
+     "creator": "Google",
+     "score": 1124,
+     "released": "2026-08",
+     "price": 9.12,
+     "openWeights": false,
+     "api": true
+    },
+    {
+     "name": "Pika H3 Flex",
+     "creator": "Pika Art",
+     "score": 1123,
+     "released": "2026-10",
+     "price": 2.1,
+     "openWeights": true,
+     "api": true
+    },
+    {
+     "name": "Dreamina Seedance 2.5 Flash (720p)",
+     "creator": "ByteDance Seed",
+     "score": 1122,
+     "released": "2026-11",
+     "price": 9.0,
+     "openWeights": false,
+     "api": true
+    },
+    {
+     "name": "Agnes-Video-2.5",
+     "creator": "Sapiens AI",
+     "score": 1066,
+     "released": "2026-08",
+     "price": 2.4,
+     "openWeights": false,
+     "api": true
+    },
+    {
+     "name": "Grok Imagine Video 1.5",
+     "creator": "SpaceXAI",
+     "score": 1051,
+     "released": "2026-05",
+     "price": 15.0,
+     "openWeights": false,
+     "api": true
+    }
+   ]
+  },
+  {
+   "task": "imageToVideo",
+   "source": "Artificial Analysis Video Arena (image to video)",
+   "sourceUrl": "https://artificialanalysis.ai/video/leaderboard/image-to-video",
+   "metric": "elo",
+   "priceUnit": "USD per minute of video",
+   "verifiedOn": "2026-11-27",
+   "entries": [
+    {
+     "name": "MAGI-2",
+     "creator": "Sand.ai",
+     "score": 1163,
+     "released": "2026-11",
+     "price": 4.8,
+     "api": true
+    },
+    {
+     "name": "Dreamina Seedance 2.5",
+     "creator": "ByteDance Seed",
+     "score": 1158,
+     "released": "2026-07",
+     "price": 34.12,
+     "api": true
+    },
+    {
+     "name": "Utopai X",
+     "creator": "Utopai Studios",
+     "score": 1148,
+     "released": "2026-09",
+     "api": false,
+     "note": "No public API"
+    },
+    {
+     "name": "Boreal-H3",
+     "creator": null,
+     "score": 1145,
+     "released": "2026-10",
+     "price": 2.42,
+     "api": true
+    },
+    {
+     "name": "Dreamina Seedance 2.0",
+     "creator": "ByteDance Seed",
+     "score": 1140,
+     "released": "2026-03",
+     "price": 22.45,
+     "api": true
+    },
+    {
+     "name": "Kling 4.0",
+     "creator": "KlingAI",
+     "score": 1139,
+     "released": "2026-10",
+     "price": 12.6,
+     "api": true
+    },
+    {
+     "name": "MiniMax H3 (768p)",
+     "creator": "MiniMax",
+     "score": 1135,
+     "released": "2026-07",
+     "price": 4.8,
+     "openWeights": true,
+     "api": true
+    },
+    {
+     "name": "Dreamina Seedance 2.5 Flash (720p)",
+     "creator": "ByteDance Seed",
+     "score": 1135,
+     "released": "2026-11",
+     "price": 9.0,
+     "api": true
+    },
+    {
+     "name": "SkyReels V4",
+     "creator": "Skywork AI",
+     "score": 1123,
+     "released": "2026-03",
+     "price": 21.0,
+     "api": true
+    },
+    {
+     "name": "HeyGen Video 1",
+     "creator": "HeyGen",
+     "score": 1123,
+     "released": "2026-10",
+     "price": 2.4,
+     "api": true
+    },
+    {
+     "name": "Hyperflow H3",
+     "creator": "Video Rebirth",
+     "score": 1120,
+     "released": "2026-09",
+     "price": 9.0,
+     "openWeights": true,
+     "api": true
+    },
+    {
+     "name": "P-Video-2-Pro",
+     "creator": "Pruna AI",
+     "score": 1118,
+     "released": "2026-09",
+     "price": 5.7,
+     "api": true
+    },
+    {
+     "name": "MiniMax H3 Max",
+     "creator": "MiniMax",
+     "score": 1117,
+     "released": "2026-08",
+     "price": 9.6,
+     "api": true
+    },
+    {
+     "name": "Pika H3 Flex",
+     "creator": "Pika Art",
+     "score": 1116,
+     "released": "2026-10",
+     "price": 2.1,
+     "openWeights": true,
+     "api": true
+    },
+    {
+     "name": "Wan 3.0",
+     "creator": "Alibaba",
+     "score": 1110,
+     "released": "2026-08",
+     "price": 12.0,
+     "api": true
+    }
+   ]
+  },
+  {
+   "task": "textToImage",
+   "source": "Artificial Analysis Image Arena",
+   "sourceUrl": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
+   "metric": "elo",
+   "priceUnit": "USD per 1,000 images",
+   "verifiedOn": "2026-11-27",
+   "entries": [
+    {
+     "name": "GPT Image 2.6 Sunburst (max)",
+     "creator": "OpenAI",
+     "score": 1264,
+     "released": "2026-11",
+     "price": 210.72,
+     "api": true
+    },
+    {
+     "name": "GPT Image 2.5 Sunburst (max)",
+     "creator": "OpenAI",
+     "score": 1230,
+     "released": "2026-09",
+     "price": 210.72,
+     "api": true
+    },
+    {
+     "name": "GPT Image 2.6 Flare (max)",
+     "creator": "OpenAI",
+     "score": 1226,
+     "released": "2026-11",
+     "price": 210.72,
+     "api": true
+    },
+    {
+     "name": "MAI-Image-2.7",
+     "creator": "Microsoft",
+     "score": 1216,
+     "released": "2026-11",
+     "price": 34.82,
+     "api": true
+    },
+    {
+     "name": "GPT Image 2.5 Flare (max)",
+     "creator": "OpenAI",
+     "score": 1212,
+     "released": "2026-09",
+     "price": 210.72,
+     "api": true
+    },
+    {
+     "name": "GPT Image 2 (high)",
+     "creator": "OpenAI",
+     "score": 1196,
+     "released": "2026-04",
+     "price": 211.0,
+     "api": true
+    },
+    {
+     "name": "Kling Image 4.0",
+     "creator": "KlingAI",
+     "score": 1181,
+     "released": "2026-11",
+     "price": 63.0,
+     "api": true
+    },
+    {
+     "name": "Nano Banana 2.1",
+     "creator": "Google",
+     "score": 1175,
+     "released": "2026-10",
+     "price": 33.6,
+     "api": true
+    },
+    {
+     "name": "Grok Imagine Image 2.0",
+     "creator": "SpaceXAI",
+     "score": 1168,
+     "released": "2026-08",
+     "price": 60.0,
+     "api": true
+    },
+    {
+     "name": "MAI-Image-2.6",
+     "creator": "Microsoft",
+     "score": 1167,
+     "released": "2026-08",
+     "price": 38.91,
+     "api": true
+    },
+    {
+     "name": "MAI-Image-2.7-Flash",
+     "creator": "Microsoft",
+     "score": 1160,
+     "released": "2026-11",
+     "price": 10.24,
+     "api": true
+    },
+    {
+     "name": "Canva Craft",
+     "creator": "Canva",
+     "score": 1158,
+     "released": "2026-10",
+     "price": 30.0,
+     "api": true
+    },
+    {
+     "name": "Nano Banana 2 (Gemini 3.1 Flash Image)",
+     "creator": "Google",
+     "score": 1145,
+     "released": "2026-02",
+     "price": 67.0,
+     "api": true
+    },
+    {
+     "name": "Seedream 5.5",
+     "creator": "ByteDance",
+     "score": 1134,
+     "released": "2026-11",
+     "price": 20.0,
+     "api": true
+    },
+    {
+     "name": "Muse Image",
+     "creator": null,
+     "score": 1127,
+     "released": "2026-07",
+     "price": 10.0,
+     "api": true
+    }
+   ]
+  },
+  {
+   "task": "llmIntelligence",
+   "source": "Artificial Analysis Intelligence Index",
+   "sourceUrl": "https://artificialanalysis.ai/leaderboards/models",
+   "metric": "index",
+   "priceUnit": "USD per index task",
+   "verifiedOn": "2026-11-27",
+   "entries": [
+    {
+     "name": "Claude Fable 5.2 Max",
+     "creator": "Anthropic",
+     "score": 65,
+     "price": 26.54,
+     "api": true,
+     "note": "Context 1M"
+    },
+    {
+     "name": "GPT-6.2 Astra Max",
+     "creator": "OpenAI",
+     "score": 62,
+     "price": 4.0,
+     "api": true,
+     "note": "Context 1M"
+    },
+    {
+     "name": "Gemini 4 Neon Xhigh",
+     "creator": "Google",
+     "score": 62,
+     "price": 6.44,
+     "api": true,
+     "note": "Context 1M"
+    },
+    {
+     "name": "Gemini 4 Carbon High",
+     "creator": "Google",
+     "score": 60,
+     "price": 7.76,
+     "api": true,
+     "note": "Context 1M"
+    },
+    {
+     "name": "Claude Opus 5.5 Max",
+     "creator": "Anthropic",
+     "score": 59,
+     "price": 10.04,
+     "api": true,
+     "note": "Context 1M"
+    },
+    {
+     "name": "GPT-6.2 Sol Max",
+     "creator": "OpenAI",
+     "score": 57,
+     "price": 1.01,
+     "api": true,
+     "note": "Context 1M"
+    },
+    {
+     "name": "Claude Sonnet 5.5 Max",
+     "creator": "Anthropic",
+     "score": 55,
+     "price": 10.02,
+     "api": true,
+     "note": "Context 1M"
+    },
+    {
+     "name": "Gemini 4 Hydrogen Xhigh",
+     "creator": "Google",
+     "score": 54,
+     "price": 3.16,
+     "api": true,
+     "note": "Context 1M"
+    },
+    {
+     "name": "GPT-6.1 Terra Max",
+     "creator": "OpenAI",
+     "score": 51,
+     "price": 0.96,
+     "api": true,
+     "note": "Context 1M"
+    },
+    {
+     "name": "Gemini 4 Argon High",
+     "creator": "Google",
+     "score": 51,
+     "price": 7.06,
+     "api": true,
+     "note": "Context 1M"
+    },
+    {
+     "name": "Muse Wonder Full Max",
+     "creator": "Meta",
+     "score": 50,
+     "api": true,
+     "note": "Context 1M"
+    },
+    {
+     "name": "Kimi K3.1 Pro",
+     "creator": "Kimi",
+     "score": 47,
+     "price": 3.68,
+     "openWeights": true,
+     "api": true,
+     "note": "Context 1M"
+    },
+    {
+     "name": "Muse Wonder Max",
+     "creator": "Meta",
+     "score": 44,
+     "price": 6.95,
+     "api": true,
+     "note": "Context 1M"
+    },
+    {
+     "name": "Qwen4 Max",
+     "creator": "Alibaba",
+     "score": 43,
+     "price": 3.27,
+     "api": true,
+     "note": "Context 984k"
+    },
+    {
+     "name": "Claude Haiku 5.5 Max",
+     "creator": "Anthropic",
+     "score": 37,
+     "price": 0.41,
+     "api": true,
+     "note": "Context 1M"
+    }
+   ]
+  },
+  {
+   "task": "openWeightLlm",
+   "source": "Artificial Analysis Intelligence Index (open weights)",
+   "sourceUrl": "https://artificialanalysis.ai/models/open-source",
+   "metric": "index",
+   "priceUnit": null,
+   "verifiedOn": "2026-11-27",
+   "entries": [
+    {
+     "name": "Kimi K3.1 Pro",
+     "creator": "Kimi",
+     "score": 47,
+     "openWeights": true,
+     "api": true,
+     "note": "2.8T params (104B active)"
+    },
+    {
+     "name": "Tencent Hy4",
+     "creator": "Tencent",
+     "score": 35,
+     "openWeights": true,
+     "api": true,
+     "note": "774B params (50.2B active)"
+    },
+    {
+     "name": "DeepSeek V4.1 Flash 1017 (Max)",
+     "creator": "DeepSeek",
+     "score": 32,
+     "openWeights": true,
+     "api": true,
+     "note": "552B params (16B active)"
+    },
+    {
+     "name": "GLM-5.3 (Max)",
+     "creator": "Z AI",
+     "score": 32,
+     "openWeights": true,
+     "api": true,
+     "note": "753B params (40B active)"
+    },
+    {
+     "name": "Inkling 2 Small",
+     "creator": "Thinking Machines",
+     "score": 31,
+     "openWeights": true,
+     "api": true,
+     "note": "594B params (17B active)"
+    },
+    {
+     "name": "MiMo-V2.6-Pro",
+     "creator": "Xiaomi",
+     "score": 30,
+     "openWeights": true,
+     "api": true,
+     "note": "1T params (42B active)"
+    },
+    {
+     "name": "Ling 3.1 Flash 1019",
+     "creator": "InclusionAI",
+     "score": 30,
+     "openWeights": true,
+     "api": true,
+     "note": "560B params (25B active)"
+    },
+    {
+     "name": "Mistral Large 4 (High)",
+     "creator": "Mistral",
+     "score": 26,
+     "openWeights": true,
+     "api": true,
+     "note": "1.1T params (52B active)"
+    },
+    {
+     "name": "Qwen3.8 27B (Xhigh)",
+     "creator": "Alibaba",
+     "score": 20,
+     "openWeights": true,
+     "api": true,
+     "note": "27B params"
+    },
+    {
+     "name": "K2 Horizon 375B A23B",
+     "creator": "Institute of Foundation Models",
+     "score": 18,
+     "openWeights": true,
+     "api": true,
+     "note": "375B params (23B active)"
+    }
+   ]
+  },
+  {
+   "task": "textToSpeech",
+   "source": "Artificial Analysis Speech Arena",
+   "sourceUrl": "https://artificialanalysis.ai/text-to-speech/leaderboard",
+   "metric": "elo",
+   "priceUnit": "USD per 1M characters",
+   "verifiedOn": "2026-11-27",
+   "entries": [
+    {
+     "name": "Eleven v4 Turbo",
+     "creator": "ElevenLabs",
+     "score": 1343,
+     "price": 40.0,
+     "api": true
+    },
+    {
+     "name": "Eleven v4",
+     "creator": "ElevenLabs",
+     "score": 1340,
+     "price": 80.0,
+     "api": true
+    },
+    {
+     "name": "StepAudio 3 TTS",
+     "creator": "StepFun",
+     "score": 1310,
+     "price": 14.0,
+     "api": true
+    },
+    {
+     "name": "Qwen-Audio-3.1-TTS-Plus",
+     "creator": "Alibaba",
+     "score": 1299,
+     "price": 19.31,
+     "api": true
+    },
+    {
+     "name": "Sonic 3.6",
+     "creator": "Cartesia",
+     "score": 1297,
+     "price": 49.0,
+     "api": true
+    },
+    {
+     "name": "Simba 3.5",
+     "creator": "Speechify",
+     "score": 1296,
+     "price": 6.58,
+     "api": true
+    },
+    {
+     "name": "Gemini 3.8 Flash TTS",
+     "creator": "Google",
+     "score": 1286,
+     "price": 16.49,
+     "api": true
+    },
+    {
+     "name": "Lightning V3.1 Pro (Oct 2026)",
+     "creator": null,
+     "score": 1279,
+     "price": 19.5,
+     "api": true
+    },
+    {
+     "name": "Fish Audio Drama 3",
+     "creator": "Fish Audio",
+     "score": 1278,
+     "price": 15.0,
+     "openWeights": true,
+     "api": true
+    },
+    {
+     "name": "Realtime TTS-2",
+     "creator": null,
+     "score": 1272,
+     "price": 20.83,
+     "api": true
+    },
+    {
+     "name": "Gemini 3.8 Flash-Lite TTS",
+     "creator": "Google",
+     "score": 1265,
+     "price": 11.03,
+     "api": true
+    },
+    {
+     "name": "Qwen-Audio-3.0-TTS-Plus",
+     "creator": "Alibaba",
+     "score": 1261,
+     "price": 19.31,
+     "api": true
+    }
+   ]
+  },
+  {
+   "task": "speechToText",
+   "source": "Artificial Analysis AA-WER",
+   "sourceUrl": "https://artificialanalysis.ai/speech-to-text",
+   "metric": "wer",
+   "priceUnit": "USD per 1,000 minutes",
+   "verifiedOn": "2026-11-27",
+   "entries": [
+    {
+     "name": "Fun-Realtime-ASR-preview",
+     "creator": null,
+     "score": 1.73,
+     "api": true
+    },
+    {
+     "name": "Scribe v3",
+     "creator": "ElevenLabs",
+     "score": 1.95,
+     "price": 3.33,
+     "api": true
+    },
+    {
+     "name": "Xing-Audio4.0-ASR-Preview",
+     "creator": "China Telecom AI",
+     "score": 2.0,
+     "price": 1.51,
+     "api": true
+    },
+    {
+     "name": "MAI-Transcribe-2",
+     "creator": "Microsoft AI",
+     "score": 2.04,
+     "price": 1.67,
+     "api": true
+    },
+    {
+     "name": "Zoom Scribe V2.1 Pro",
+     "creator": "Zoom",
+     "score": 2.06,
+     "price": 5.83,
+     "api": true
+    },
+    {
+     "name": "Voxtral Small Transcribe 3",
+     "creator": "Mistral",
+     "score": 2.09,
+     "price": 4.0,
+     "api": true
+    },
+    {
+     "name": "Scribe v2",
+     "creator": "ElevenLabs",
+     "score": 2.18,
+     "price": 3.67,
+     "api": true
+    },
+    {
+     "name": "Voxtral Mini Transcribe 3",
+     "creator": "Mistral",
+     "score": 2.22,
+     "price": 3.5,
+     "api": true
+    },
+    {
+     "name": "SOV-Transcribe-1",
+     "creator": "Salesforce",
+     "score": 2.28,
+     "openWeights": true,
+     "api": true
+    },
+    {
+     "name": "Grok Voice Transcribe 2.0",
+     "creator": "SpaceXAI",
+     "score": 2.29,
+     "price": 1.67,
+     "api": true
+    }
+   ]
+  }
+ ]
+}
